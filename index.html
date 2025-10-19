@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energy Website - Televisions</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/viz.css">
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="js/scripts.js" defer></script>
+  <script src="js/shared-constants.js"></script>
+  <script src="js/histogram.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/load-data.js"></script>
+  <script src="js/scatterplot.js"></script>
+  
+</head>
+<body>
+  <!-- Menu -->
+  <header>
+    <nav>
+      <a href="index.html"><img src="images/PowerIcon.png" alt="Power Logo" class="logo"></a>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="televisions.html">Televisions</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="exercise4.html">Exercise</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class = "h1_dashboard">
+        <h1 class = "h1_middle">TV Energy Consumption Dashboard</h1>
+    </div>
+
+    <div class="note-box">
+      <h3>Note</h3>
+      <p>The scatter plot, donut chart, and bar chart are based on television data provided by the <strong>GREENHOUSE & ENERGY MINIMUM STANDARDS REGULATOR</strong>.</p>
+      <p>Spot price datasets used in the line chart are also processed in the same workflow.</p>
+      <p><strong>Important:</strong> Some missing data points have been handled using <em>linear regression</em> in <strong>Knime</strong> to complete the visualizations.</p>
+      <p>All charts were created by <strong>Bui Quang Doan – 104993227</strong> with AI support</p>
+      <p class="warning">These charts are for reference and educational purposes only. Do not use them for professional analysis or decision-making.</p>
+    </div>
+   
+    <div>
+      <svg class = "scatterPlot" width = "1200" height = "400"></svg>
+    </div>
+
+    <div id="chartsRow">
+      <!-- Donut Chart -->
+      <div id="donutDiv">
+          <svg class="donutChart" width="500" height="450"></svg>
+      </div>
+
+        <!-- Bar Chart -->
+      <div id="barDiv">
+          <svg class="barChart" width="500" height="450"></svg>
+      </div>
+    </div>
+
+    <div>
+      <svg class = "lineChart" width = "1200" height = "400"></svg>
+    </div>
+    <!--Exercise 6-->
+    <div class="histogram-wrapper">
+        <h1>Energy Consumption for different TV screen types and sizes</h1>
+        <p>Most TV's on sale in Australia are LED and they vary considerably in energy consumption.</p>
+
+        <div id="filters"></div>
+
+        <div id="chart"></div>
+
+        <div id="filters-size"></div>
+    </div>
+    
+    <div class="container">
+      <h2>Energy Consumption vs. Star Rating</h2>
+      <p>Each circle represents a TV model. Color indicates screen technology, and hovering over a circle reveals its screen size.</p>
+      <div id="scatterplot-container"></div>
+    </div>
+
+    <!-- <svg class ="modelChart" width = "700" height ="600"></svg>
+    <svg class ="powerChart" width = "700" height ="600"></svg> -->
+
+
+
+  </main>
+
+  
+
+  <footer>
+    <p>&copy; 2025 Bui Quang Doan | Website created with assistance from GenAI</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+.histogram-wrapper .bar {
+  fill: #525252; /* Màu xám */
+}
+
+.axis-label {
+    font-size: 12px;
+    fill: #555;
+    text-anchor: middle;
+}
+
+.tick text {
+    font-size: 11px;
+}

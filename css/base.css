@@ -1,0 +1,38 @@
+.histogram-wrapper {
+    padding: 20px 40px;
+    max-width: 900px;
+    margin: 40px auto; /* Thêm khoảng cách trên dưới */
+    border-radius: 8px;
+}
+
+.histogram-wrapper h1, 
+.histogram-wrapper h2, 
+.histogram-wrapper p {
+    color: #4a4a4a;
+}
+
+#filters, #filters-size {
+    margin-bottom: 20px;
+}
+
+.filter-button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background-color: #f6ab6c;
+    color: #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+}
+
+.filter-button:hover {
+    opacity: 0.8;
+}
+
+.filter-button.active {
+    background-color: #d95f02;
+    color: white;
+}

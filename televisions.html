@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Televisions | Energy Website</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/scripts.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  
+  <header>
+    <nav>
+      <a href="index.html"><img src="images/PowerIcon.png" alt="Power Logo" class="logo"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="televisions.html" class="active">Televisions</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="exercise4.html">Exercise</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <main>
+    <h1>Televisions in Australia</h1>
+    <p>Nowadays, televisions have become increasingly popular around the world.These digital devices offer a wide range of benefits that attract many users.However, choosing the right type of TV can be a challenging decision if you do not have base knowledge before.
+That’s why we’re here — to offer helpful suggestions based on our research and experience.</p>
+
+    <h3 >Question 1: What type of TV screen technologies are currently available in Australia and which are the most frequent?</h3>
+    <p>According to Bui Quang Doan (2025), LCD (LED) screen technology is the most widely used, reaching a usage count of 3,785 units. In comparison, LCD and OLED technologies were used in production at significantly lower rates, with 460 and 316 units respectively.
+ </p>
+  <br>
+    
+    <h4 style ="text-align: center;">The most frequent TV technologies used in production in Australia</h4>
+    <canvas id ="tvtechChart" width="250" height = "150"></canvas>
+
+    <br>
+
+    <h3>Question 2: What screen sizes are currently available, and which are the most frequent?</h3>
+    <p>Due to the wide variety of screen sizes, Mr. Doan decided to categorize them into groups using a node numeric binner ranging from 16 to 116 inches.
+The study revealed that the 50–58 inch group had the highest proportion of usage.
+</p>
+    <br>
+    <h4 style ="text-align: center;">The most frequent TV screensizes produced in Australia</h4>
+    <canvas id="tvscreensizeChart" width="400" height="300"></canvas>
+
+    <br>
+
+    <h3>Question 3: Which type of screen technology consumes the least amount of power?</h3>
+    <p>According to the analysis conducted in KNIME, the current test sample indicates that LCD screen technology consumes the least amount of power, with an average of 82 units.
+In contrast, LCD (LED) and OLED technologies show significantly higher power consumption levels, at 120.7 and 132.62 units respectively. (For reference purposes only.)
+</p>
+    <canvas id ="tvpowerconsumeChart" width="250" height = "150"></canvas>
+
+
+
+
+    <script src = "js/chart.js"></script>
+  </main>
+
+  
+  <footer>
+    <p>&copy; 2025 Bui Quang Doan | Website created with assistance from GenAI</p>
+  </footer>
+</body>
+</html>

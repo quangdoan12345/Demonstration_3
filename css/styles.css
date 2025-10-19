@@ -1,0 +1,134 @@
+/* Reset mặc định một chút */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ----- HEADER + NAV ----- */
+header {
+  background: #222; /* nền tối để logo + menu nổi bật */
+  padding: 10px 20px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav .logo {
+  height: 40px;
+  cursor: pointer;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Hover feedback */
+nav ul li a:hover {
+  background: red;
+  border-radius: 5px;
+}
+
+/* Active page feedback */
+nav ul li a.active {
+  border-bottom: 2px solid red;
+  font-weight: bold;
+}
+
+/* ----- MAIN CONTENT ----- */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+main h1 {
+  color: #222;
+  margin-bottom: 15px;
+}
+
+main p {
+  margin-bottom: 12px;
+}
+
+/* ----- FOOTER ----- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: white;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* ----- Exercise 4.3 - Step 2 ----- */
+
+.responsive-svg-container { 
+    margin-right: auto;
+    margin-left: auto;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.modelChart {
+  margin-top: 20px;
+}
+
+#chartsRow {
+  display: flex;               /* Dùng flexbox để đặt ngang */
+  justify-content: space-around; /* Khoảng cách đều giữa các biểu đồ */
+  align-items: flex-start;     /* Căn theo đỉnh trên */
+  gap: 30px;                   /* Khoảng cách giữa Donut và Bar */
+  margin-top: 30px;
+}
+
+#donutDiv, #barDiv {
+  text-align: center;          /* Căn giữa tiêu đề */
+}
+
+.h1_dashboard {
+  display: flex;
+  justify-content: center;
+
+}
+
+.note-box {
+  background-color: #f9f9f9;
+  border-left: 6px solid #4CAF50;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.note-box h3 {
+  margin-top: 0;
+  color: #333;
+}
+.note-box p {
+  margin: 8px 0;
+  color: #555;
+}
+.note-box .warning {
+  color: #d9534f;
+  font-weight: bold;
+}
